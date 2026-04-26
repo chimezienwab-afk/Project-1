@@ -61,4 +61,4 @@ When the shell finds a | (pipe symbol), it splits the arguments into two arrays:
 
 Conclusion
 
-Building Quash taught me a lot about managing parent-child processes. Debugging race conditions gave me a deeper understanding of kernel-level system calls. I ran into issues like background processes fighting for standard output or pipes hanging because of unclosed file descriptors. In the end, Quash meets all the requirements and extra-credit features. It is lightweight, reliable, and can handle complex command chaining and process management.
+Building Quash taught me a lot about managing parent-child processes. Debugging race conditions gave me a deeper understanding of kernel-level system calls. I ran into issues like background processes fighting for standard output or pipes hanging because of unclosed file descriptors. In the end, Quash meets all the requirements and extra-credit features. It is lightweight, reliable, and can handle complex command chaining and process management.# Project-1
